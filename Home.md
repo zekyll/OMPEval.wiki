@@ -72,6 +72,12 @@ The following tests were run on Intel 3770k @4.28Ghz using a single thread. Resu
     <td>50</td><td>21</td><td>57</td>
     <td>92</td><td>69</td><td>87</td>
 </tr>
+<tr>
+    <td><a href="http://www.paulsenzee.com/2007/01/7.html">Senzee 7 card</a></td>
+    <td>31</td><td>21</td><td>32</td>
+    <td>29</td><td>13</td><td>23</td>
+    <td>24</td><td>20</td><td>27</td>
+</tr>
 </table>
 
 (*) Compiled with lookup table that has no support for hands smaller than 7 cards.
