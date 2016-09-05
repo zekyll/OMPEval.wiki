@@ -49,6 +49,12 @@ The following tests were run on Intel 3770k @4.28Ghz using a single thread. Resu
     <td><b>1544</b></td><td>19</td><td></td>
 </tr>
 <tr>
+    <td><a href="http://www.holdemresources.net/misc/handeval/">Plexiq</a></td>
+    <td>290</td><td>156</td>232<td></td>
+    <td>43</td><td>38</td><td>46</td>    
+    <td>183</td><td>131</td><td>174</td>    
+</tr>
+<tr>
     <td><a href="https://github.com/ashelly/ACE_eval">ACE (decompr.)</a></td>
     <td>80</td><td>43</td><td>87</td>
     <td>75</td><td>38</td><td>62</td>
